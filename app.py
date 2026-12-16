@@ -23,7 +23,9 @@ def xem_hang_doi():
      return tong_trang
 
 def in_tiep():
-    pass
+    global giay_con
+    if len(hang_doi) == 0 or giay_con < hang_doi[0]["so_trang"]:
+        return -1
 
 
 if __name__ == "__main__":
